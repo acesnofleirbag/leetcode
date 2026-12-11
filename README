@@ -1,0 +1,25 @@
+[_] 0/1 knapsack
+[_] bitwise XOR
+[_] cyclic sort
+[_] fast and slow pointers
+[_] fibonacci numbes
+[_] in-place reversal of a linkedlist
+[_] k-way merge
+[_] longest common substring
+[_] merge intervals
+[*] modified binary search (binary search for a specific use case)
+    - find max/min value
+    - find a limit
+[*] monotonic stack
+[_] palindromic subsequence
+[_] subsets
+[_] topological sort
+[_] tree breadth-first search
+[*] tree depth-first search
+[_] two heaps
+[*] sliding window (two pointers)
+[x] top 'k' elements (bucket sort)
+[x] two pointers
+    - find tuples
+    - substrings (sliding window)
+    - palindromes
